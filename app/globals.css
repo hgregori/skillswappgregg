@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --byu-gold: #FFC72C;
+  --byu-gold-hover: #E5B020;
+  --byu-dark: #171717;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: var(--byu-dark);
+  }
+}
